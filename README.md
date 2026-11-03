@@ -1,5 +1,8 @@
 # LetsEncrypt
 
+> **Archived 2026-11-03 (Jody: "archive it, send it to the boneyard. We have no purpose for it anymore.").** tacplus deployments get their TLS certificates from the deployment pipeline instead: a pinned ACME client (`lego`) completes DNS-01 against Cloud DNS, the certificate is stored as a Secret Manager version, and the uni-config references it (`tacplus-dev/roadmap:decisions/certificates-by-pipeline-2026-11-03.md`). Read-only from here on.
+
+
 LetsEncrypt obtains TLS certificates from Let's Encrypt via the ACME protocol
 and stores them in kernel's Identity state. It periodically checks for
 certificate expiry and handles automatic renewal. Only needed when using
