@@ -8,7 +8,6 @@ Ported from schematic 2026-10-23. Unreleased; tacplus floor 2.4 (declared in tac
 
 ## Next
 - Nothing unblocked; see Later.
-- Once-and-done DNS-01 mode (obtain, check), stateless, run by the deployment pipeline; the certificate goes to a Secret Manager version (#9). Agent, at Jody's request, 2026-11-03 (`tacplus-dev/roadmap:decisions/certificates-by-pipeline-2026-11-03.md`).
 
 ## Later
 - Declare the tacplus floor 2.4 (#1), blocked by tacplus-dev/tacplus#188, tacplus-dev/tacplus#189
